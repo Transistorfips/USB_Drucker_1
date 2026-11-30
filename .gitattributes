@@ -1,0 +1,15 @@
+# Standardmäßig Zeilenumbrüche automatisch handhaben
+* text=auto
+
+# B&R Quellcode- und Konfigurationsdateien immer mit Windows-CRLF belassen
+*.st text eol=crlf
+*.var text eol=crlf
+*.typ text eol=crlf
+*.fun text eol=crlf
+*.pkg text eol=crlf
+*.apj text eol=crlf
+*.hw text eol=crlf
+*.hwl text eol=crlf
+*.iom text eol=crlf
+*.sw text eol=crlf
+*.dob text eol=crlf

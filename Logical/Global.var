@@ -1,0 +1,5 @@
+VAR
+	In_1_Start : BOOL;
+	LED_2 : BOOL;
+	LED_1 : BOOL;
+END_VAR

@@ -1,0 +1,29 @@
+
+VAR
+	Step            : UINT := 0;
+	bPrintTrigger   : BOOL := FALSE; (* Flanke zum Drucken *)
+    
+	(* AsUSB Bausteine & Variablen *)
+	UsbNodeListGet_0 : UsbNodeListGet;
+	UsbNodeGet_0     : UsbNodeGet;
+	NodeIdList       : ARRAY[0..15] OF UDINT;
+	UsbDeviceData    : usbNode_typ;
+	DeviceName       : STRING[128];
+    
+	(* DvFrame Bausteine & Variablen *)
+	FRM_xopen_0      : FRM_xopen;
+	FRM_gbuf_0       : FRM_gbuf;
+	FRM_write_0      : FRM_write;
+	FRM_close_0      : FRM_close;
+    
+	Ident            : UDINT;
+	SendBuffer       : UDINT;
+	SendBufferLen    : UINT;	
+	PrintText : STRING[255] := 'Hallo Welt + 2 x LF insgesamt. $L$L';
+	
+END_VAR
+
+
+VAR CONSTANT
+
+END_VAR

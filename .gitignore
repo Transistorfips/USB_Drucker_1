@@ -1,0 +1,16 @@
+# B&R Automation Studio 4.12 Build- und Temp-Ordner
+Temp/
+Binaries/
+Diagnosis/
+
+# Lokale Benutzer- und Fenstereinstellungen (verhindert unnötige Diffs)
+*.user
+*.set
+*.lby
+LastUser.set
+*.bak
+*.log
+
+# Optional: Falls du generierte Bibliotheken oder Simulationsdaten ausschließen willst
+*.br
+as/

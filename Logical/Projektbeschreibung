@@ -1,0 +1,7 @@
+USB_Drucker_1
+20.11.2026
+
+Beschreibung:
+=============
+
+Gibt ein "Hallo X20CP1584" auf dem Drucker aus. Wird mit bPrintTrigger im Watch Window gestartet. Getestet mit unterer USB-Schnittstelle.
